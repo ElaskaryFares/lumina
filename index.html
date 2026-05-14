@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMINA — Beyond Perception</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Syne:wght@400;500;700;800&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="noise"></div>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="logo">LUM<span>I</span>NA</a>
+  <ul class="nav-links">
+    <li><a href="#features">Features</a></li>
+    <li><a href="#showcase">Design</a></li>
+    <li><a href="#specs">Specs</a></li>
+    <li><a href="#story">Story</a></li>
+  </ul>
+  <button class="nav-cta"><span>Pre-Order</span></button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="particles" id="particles"></div>
+
+  <div class="device-container">
+    <div class="device-ring"></div>
+    <div class="device-ring"></div>
+    <div class="device-ring"></div>
+    <div class="device-orb">
+      <div class="device-highlight"></div>
+      <div class="device-dot"></div>
+    </div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">Introducing · Lumina One · 2025</div>
+    <h1 class="hero-title">Beyond<br><em>Perception.</em></h1>
+    <p class="hero-sub">The first AI device that understands the world the way you do — with emotional depth, spatial awareness, and neural precision.</p>
+    <div class="hero-actions">
+      <button class="btn-primary">Experience Now</button>
+      <button class="btn-ghost">Watch Film</button>
+    </div>
+  </div>
+
+  <div class="scroll-hint">
+    <div class="scroll-line"></div>
+    <span class="scroll-label">Scroll</span>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div id="marquee">
+  <div class="marquee-track" id="marquee-track">
+    <!-- JS will populate -->
+  </div>
+</div>
+
+<!-- STATEMENT -->
+<section id="statement">
+  <div class="statement-line reveal" data-delay="0">Intelligence</div>
+  <div class="statement-line reveal" data-delay="100">is no longer <em>artificial.</em></div>
+  <div class="statement-divider"></div>
+  <div class="statement-line reveal" data-delay="200">It lives</div>
+  <div class="statement-line reveal" data-delay="300">in the space</div>
+  <div class="statement-line reveal" data-delay="400">between <em>thought</em></div>
+  <div class="statement-line reveal" data-delay="500">and <em>reality.</em></div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="features-header reveal">
+    <span class="section-label">Capabilities</span>
+    <h2 class="section-title">Engineered<br>at every layer.</h2>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card reveal" data-delay="0">
+      <div class="feature-num">01</div>
+      <div class="feature-icon">◈</div>
+      <div class="feature-name">Neural Core X</div>
+      <div class="feature-desc">A 3nm AI chipset that processes 40 trillion operations per second — faster than conscious thought itself.</div>
+      <span class="feature-tag">→ 40 TOPS</span>
+    </div>
+    <div class="feature-card reveal" data-delay="100">
+      <div class="feature-num">02</div>
+      <div class="feature-icon">◉</div>
+      <div class="feature-name">Spatial Awareness</div>
+      <div class="feature-desc">Six-axis environmental sensing maps your world in real-time, understanding depth, light, and spatial context.</div>
+      <span class="feature-tag">→ 6-DOF SENSING</span>
+    </div>
+    <div class="feature-card reveal" data-delay="200">
+      <div class="feature-num">03</div>
+      <div class="feature-icon">⬡</div>
+      <div class="feature-name">Quantum Audio</div>
+      <div class="feature-desc">Adaptive sound that sculpts itself around your environment. Silence becomes a design choice, not a limitation.</div>
+      <span class="feature-tag">→ 24-BIT / 192KHZ</span>
+    </div>
+    <div class="feature-card reveal" data-delay="0">
+      <div class="feature-num">04</div>
+      <div class="feature-icon">⬢</div>
+      <div class="feature-name">Emotional Intelligence</div>
+      <div class="feature-desc">Biometric emotional mapping understands your state and adapts every experience to how you actually feel.</div>
+      <span class="feature-tag">→ 98.4% ACCURACY</span>
+    </div>
+    <div class="feature-card reveal" data-delay="100">
+      <div class="feature-num">05</div>
+      <div class="feature-icon">◎</div>
+      <div class="feature-name">Perpetual Energy</div>
+      <div class="feature-desc">Kinetic and solar co-harvesting with a 72-hour reserve. A device that never asks you to stop.</div>
+      <span class="feature-tag">→ 72H RESERVE</span>
+    </div>
+    <div class="feature-card reveal" data-delay="200">
+      <div class="feature-num">06</div>
+      <div class="feature-icon">◇</div>
+      <div class="feature-name">Holographic UI</div>
+      <div class="feature-desc">Micro-projection creates a 4K interface in open air. Your workspace is wherever you are.</div>
+      <span class="feature-tag">→ 4K PROJECTION</span>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT SHOWCASE -->
+<section id="showcase">
+  <div class="showcase-inner">
+    <div class="showcase-device reveal">
+      <div class="showcase-orb"></div>
+    </div>
+    <div class="showcase-text reveal" data-delay="150">
+      <span class="section-label">Design Philosophy</span>
+      <h2>Matter shaped<br>by <em style="font-style:italic;color:var(--accent2)">intention.</em></h2>
+      <p>Formed from a single piece of aerospace-grade ceramic, Lumina One weighs less than 38 grams. Every surface, curve, and material choice reflects a single obsession: that beauty and function are not opposing forces.</p>
+      <div class="showcase-stats">
+        <div class="showcase-stat">
+          <div class="showcase-stat-val">38<span>g</span></div>
+          <div class="showcase-stat-label">Total Weight</div>
+        </div>
+        <div class="showcase-stat">
+          <div class="showcase-stat-val">3<span>nm</span></div>
+          <div class="showcase-stat-label">Node Process</div>
+        </div>
+        <div class="showcase-stat">
+          <div class="showcase-stat-val">0<span>°</span></div>
+          <div class="showcase-stat-label">Sharp Edges</div>
+        </div>
+        <div class="showcase-stat">
+          <div class="showcase-stat-val">1<span>piece</span></div>
+          <div class="showcase-stat-label">Ceramic Shell</div>
+        </div>
+      </div>
+      <button class="btn-primary">Explore Design</button>
+    </div>
+  </div>
+</section>
+
+<!-- SPECS -->
+<section id="specs">
+  <div class="specs-grid">
+    <div class="specs-text reveal">
+      <span class="section-label">Performance</span>
+      <h2 class="section-title">Numbers that<br>redefine limits.</h2>
+      <p>Lumina's Neural Core X doesn't just outperform — it renders previous benchmarks irrelevant. Built for a world that hasn't been designed yet.</p>
+      <ul class="specs-list">
+        <li><strong>Neural Engine:</strong> 40 trillion ops/sec</li>
+        <li><strong>Memory:</strong> 32GB Unified at 400GB/s</li>
+        <li><strong>Display:</strong> Holographic, 4K 240Hz</li>
+        <li><strong>Sensors:</strong> 47 environmental inputs</li>
+        <li><strong>OS:</strong> Lumina OS 1.0 — adaptive AI</li>
+      </ul>
+    </div>
+    <div class="specs-vis">
+      <div class="spec-card reveal" data-delay="0">
+        <div class="spec-val">72<span>h</span></div>
+        <div class="spec-label">Battery Life</div>
+        <div class="spec-bar"><div class="spec-bar-fill" style="--w:0.9"></div></div>
+      </div>
+      <div class="spec-card reveal" data-delay="100">
+        <div class="spec-val">40<span>T</span></div>
+        <div class="spec-label">Neural Ops/s</div>
+        <div class="spec-bar"><div class="spec-bar-fill" style="--w:1"></div></div>
+      </div>
+      <div class="spec-card reveal" data-delay="200">
+        <div class="spec-val">0.3<span>ms</span></div>
+        <div class="spec-label">Latency</div>
+        <div class="spec-bar"><div class="spec-bar-fill" style="--w:0.97"></div></div>
+      </div>
+      <div class="spec-card reveal" data-delay="300">
+        <div class="spec-val">240<span>hz</span></div>
+        <div class="spec-label">Refresh Rate</div>
+        <div class="spec-bar"><div class="spec-bar-fill" style="--w:0.85"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section id="story">
+  <div class="story-inner">
+    <div style="margin-bottom: 80px;" class="reveal">
+      <span class="section-label">The Vision</span>
+      <h2 class="section-title">How we<br>got here.</h2>
+    </div>
+    <div class="story-steps">
+      <div class="story-step">
+        <div class="story-step-num">2021</div>
+        <div class="story-step-content">
+          <h3>The Question</h3>
+          <p>What if a device could understand not just what you say, but what you mean? We began by unlearning everything we knew about human-machine interaction.</p>
+        </div>
+      </div>
+      <div class="story-step">
+        <div class="story-step-num">2022</div>
+        <div class="story-step-content">
+          <h3>The Breakthrough</h3>
+          <p>After 18 months, we discovered that emotional state is the missing variable in every AI interaction. We built a new model from scratch around it.</p>
+        </div>
+      </div>
+      <div class="story-step">
+        <div class="story-step-num">2023</div>
+        <div class="story-step-content">
+          <h3>The Form</h3>
+          <p>Technology this intimate demands a form worthy of it. We partnered with aerospace engineers and material scientists to create something unprecedented.</p>
+        </div>
+      </div>
+      <div class="story-step">
+        <div class="story-step-num">2025</div>
+        <div class="story-step-content">
+          <h3>The Moment</h3>
+          <p>Lumina One. Not a product, but a new relationship between human consciousness and computational intelligence. Available now.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section id="quote">
+  <p class="quote-text reveal">"The most profound technologies disappear — they weave themselves into the fabric of everyday life until they are indistinguishable from it."</p>
+  <span class="quote-source reveal" data-delay="200">— Lumina Design Manifesto, 2025</span>
+</section>
+
+<!-- FINAL CTA -->
+<section id="cta-final">
+  <div class="cta-bg"></div>
+  <h2 class="cta-final-title reveal">Experience<br>the <em>Future</em><br>Today.</h2>
+  <p class="cta-final-sub reveal" data-delay="150">Join 240,000 people on the waiting list. First shipments begin March 2026.</p>
+  <div class="cta-actions reveal" data-delay="300">
+    <button class="btn-primary">Reserve Your Lumina</button>
+    <button class="btn-ghost">Learn More</button>
+  </div>
+  <p class="cta-price reveal" data-delay="450">Starting at <strong>$2,499</strong> · Free returns · 2-year warranty</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Fares Technologies Inc. All rights reserved.</p>
+  <div class="footer-links">
+    <a href="#">Privacy</a>
+    <a href="#">Terms</a>
+    <a href="#">Careers</a>
+    <a href="#">Press</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
